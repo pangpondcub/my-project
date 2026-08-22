@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HomeLab Dashboard</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <div class="meter"><i>CPU</i><div><span>CPU</span><b id="cpu">--</b><div class="bar"><span></span></div></div></div>
+      <div class="meter"><i>RAM</i><div><span>RAM</span><b id="ram">--</b><div class="bar"><span></span></div></div></div>
+      <input class="search" id="search" placeholder="Search services...">
+      <time class="time" id="time"></time>
+    </header>
+    <section class="quick"><div class="links" id="quick"></div><aside class="calendar"><div class="cal-head"><span>&lsaquo;</span><span id="month"></span><span>&rsaquo;</span></div><div class="days" id="days"></div></aside></section>
+    <div id="sections"></div>
+  </main>
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

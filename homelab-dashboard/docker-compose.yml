@@ -1,0 +1,20 @@
+services:
+  dashboard:
+    image: nginx:alpine
+    container_name: homelab-dashboard
+    restart: unless-stopped
+    ports:
+      - "8100:80"
+    volumes:
+      - ./:/usr/share/nginx/html:ro
+  status-api:
+    image: python:3.12-alpine
+    container_name: homelab-status-api
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "8110:8110"
+    volumes:
+      - ./server/api.py:/app/api.py:ro
+    command: ["python","/app/api.py"]

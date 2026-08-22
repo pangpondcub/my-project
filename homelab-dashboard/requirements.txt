@@ -1,0 +1,2 @@
+# No Python packages are required.
+# The optional Proxmox status API uses only the Python standard library.
